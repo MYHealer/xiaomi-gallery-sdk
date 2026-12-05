@@ -1,12 +1,14 @@
 # Xiaomi Gallery Private API SDK
 
 [![License: personal study only](LICENSE)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/MYHealer/xiaomi-gallery-sdk/pulls)
 
 A reverse-engineered Python SDK for Xiaomi Cloud Gallery's private APIs — the `sid=micloud` surface behind the PC client. It bundles the QR-login credential chain, the AES-CBC + SHA1 signing/transport layer, and gallery / photo metadata, album, recycle-bin and transfer helpers.
 
 > **Personal / research project only. Not affiliated with or endorsed by Xiaomi. Commercial use is prohibited.** Use it only with an account you own. You accept all risks and responsibilities.
 
-The documentation layout is inspired by [python-miio](https://github.com/rytilahti/python-miio). This is **not** an official SDK and not a general Xiaomi cloud client: it focuses on the gallery service only.
+The documentation layout follows [python-miio](https://github.com/rytilahti/python-miio). This is **not** an official SDK and not a general Xiaomi cloud client: it focuses on the gallery service only.
 
 ## Table of contents
 
@@ -151,6 +153,7 @@ An offline self-test needs no network and no credentials. It checks signing, hex
 
 ```bash
 python tests/test_selftest.py
+# ALL OK (offline)
 ```
 
 ## Troubleshooting
@@ -175,6 +178,7 @@ Personal study & research only, no commercial use. See [LICENSE](LICENSE).
 
 ## Related projects
 
+- [xiaoai-asr-sdk](https://github.com/MYHealer/xiaoai-asr-sdk) — ASR `rpcproxy` endpoints on the anonymous DAA auth chain.
 - [xiaomi-notes-sdk](https://github.com/MYHealer/xiaomi-notes-sdk) — notes / todos / folders on the same micloud chain.
 - [xiaomi-recorder-sdk](https://github.com/MYHealer/xiaomi-recorder-sdk) — recorder cloud sync stream / KSS RC4 download.
 - [xiaoai-mcp-sdk](https://github.com/MYHealer/xiaoai-mcp-sdk) — read-first MCP server for the miclaw agent-api.
